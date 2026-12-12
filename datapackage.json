@@ -1,6 +1,7 @@
 {
   "name": "cirp-freshmen-survey",
-  "title": "CIRP Freshmen Survey",
+  "title": "US College Freshmen Survey 2014",
+  "description": "In 2014, 86% of first-year students at US four-year colleges and universities said getting a better job was a very important reason to go to college; fewer than half said becoming more cultured. The data is UCLA's 2014 CIRP Freshman Survey of about 150,000 first-time, full-time students, broken down by type of college, with the list of colleges taking part.",
   "resources": [
     {
       "path": "data/freshmen-survey.csv",
@@ -227,5 +228,80 @@
     }
   ],
   "profile": "data-package",
-  "collection": "education"
+  "collection": "education",
+  "views": [
+    {
+      "name": "reasons-for-college",
+      "title": "A better job was the top reason US freshmen gave for going to college in 2014",
+      "resources": [
+        "freshmen-survey"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 260,
+        "transform": [
+          {
+            "filter": {
+              "field": "Survey",
+              "oneOf": [
+                "To be able to get a better job",
+                "To learn more about things that interest me",
+                "To get training for a specific career",
+                "To be able to make more money",
+                "To gain a general education and appreciation of ideas",
+                "To prepare myself for graduate or professional school",
+                "To make me a more cultured person"
+              ]
+            }
+          },
+          {
+            "calculate": "datum['All Bacc Institutions']",
+            "as": "pct"
+          }
+        ],
+        "mark": {
+          "type": "bar",
+          "color": "#111827"
+        },
+        "encoding": {
+          "y": {
+            "field": "Survey",
+            "type": "nominal",
+            "sort": "-x",
+            "axis": {
+              "title": null,
+              "labelLimit": 360
+            }
+          },
+          "x": {
+            "field": "pct",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                0,
+                100
+              ]
+            },
+            "axis": {
+              "title": "Share of freshmen calling it very important (%)"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "Survey",
+              "type": "nominal",
+              "title": "Reason"
+            },
+            {
+              "field": "pct",
+              "type": "quantitative",
+              "title": "Very important (%)",
+              "format": ".1f"
+            }
+          ]
+        }
+      }
+    }
+  ]
 }
