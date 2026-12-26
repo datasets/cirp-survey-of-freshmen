@@ -9,9 +9,9 @@ by the Higher Education Research Institute at UCLA https://www.heri.ucla.edu/mon
 
 It consists of several types of information:
 
-1. Information obtained from the survey of freshmen about their opinions, politics,race, wealth, social status etc in file `freshmen_survey.csv`
+1. Information obtained from the survey of freshmen about their opinions, politics,race, wealth, social status etc in file `freshmen-survey.csv`
 2. Information about institutions participating in the 2014 CIRP Freshman Survey in file `institutions.csv`
-3. Estimated standard errors of percentages for comparison groups of various sizes in file `standard_errors.csv`
+3. Estimated standard errors of percentages for comparison groups of various sizes in file `standard-errors.csv`
 
 ## Preparation
 
@@ -25,10 +25,10 @@ Also make note that java must also be installed on the system. To get the final 
 TheAmericanFreshman2014.pdf. The script splits the document into pages and parses tables which are then merged into three resources.
 
 ```
-to get freshmen_survey.csv, institutions.csv, standard_errors.csv
+to get freshmen-survey.csv, institutions.csv, standard-errors.csv
 scripts/process.py
 ```
 
 ## License
 
-Public Domain Dedication and License (PDDL)
+The report is © 2014 the Regents of the University of California. This dataset holds only the figures from its tables, which are facts; the Public Domain Dedication and License (PDDL) covers our packaging of them, not the report. Please cite the report when you use the numbers.
