@@ -310,5 +310,12 @@
       "title": "The American Freshman: National Norms Fall 2014, Higher Education Research Institute, UCLA",
       "path": "https://www.heri.ucla.edu/monographs/TheAmericanFreshman2014.pdf"
     }
+  ],
+  "licenses": [
+    {
+      "name": "ODC-PDDL-1.0",
+      "path": "https://opendatacommons.org/licenses/pddl/1-0/",
+      "title": "Open Data Commons Public Domain Dedication and License v1.0"
+    }
   ]
 }
