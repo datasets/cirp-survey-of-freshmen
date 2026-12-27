@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/cirp-survey-of-freshmen"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-In 2014, 86% of first-year students at US four-year colleges and universities said getting a better job was a very important reason to go to college; fewer than half said becoming more cultured. The data is UCLA's 2014 CIRP Freshman Survey of about 150,000 first-time, full-time students, broken down by type of college, with the list of colleges taking part.
+Fewer than one in 100 US college freshmen in 2014 had a C average in high school; more than half had an A or A-. The data is UCLA's 2014 CIRP Freshman Survey of about 150,000 first-time, full-time students, broken down by type of college, with the list of colleges taking part.
 
 ## Data
 
