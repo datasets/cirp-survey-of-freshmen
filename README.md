@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/cirp-survey-of-freshmen"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Fewer than one in 100 US college freshmen in 2014 had a C average in high school; more than half had an A or A-. The data is UCLA's 2014 CIRP Freshman Survey of about 150,000 first-time, full-time students, broken down by type of college, with the list of colleges taking part.
+More than half of freshmen at US four-year colleges in 2014 had an A or A- average in high school; fewer than one in 100 had a C. The data is UCLA's 2014 CIRP Freshman Survey of about 150,000 first-time, full-time students, broken down by type of college, with the list of colleges taking part.
 
 ## Data
 
