@@ -258,6 +258,10 @@
           {
             "calculate": "datum['All Bacc Institutions']",
             "as": "pct"
+          },
+          {
+            "calculate": "{'To be able to get a better job': 'A better job', 'To learn more about things that interest me': 'Learn what interests me', 'To get training for a specific career': 'Train for a career', 'To be able to make more money': 'Make more money', 'To gain a general education and appreciation of ideas': 'General education', 'To prepare myself for graduate or professional school': 'Prepare for grad school', 'To make me a more cultured person': 'Become more cultured'}[datum.Survey]",
+            "as": "reason"
           }
         ],
         "mark": {
@@ -266,7 +270,7 @@
         },
         "encoding": {
           "y": {
-            "field": "Survey",
+            "field": "reason",
             "type": "nominal",
             "sort": "-x",
             "axis": {
@@ -284,7 +288,8 @@
               ]
             },
             "axis": {
-              "title": "Share of freshmen calling it very important (%)"
+              "title": "% of freshmen",
+              "tickCount": 5
             }
           },
           "tooltip": [
@@ -301,7 +306,8 @@
             }
           ]
         }
-      }
+      },
+      "description": "Share of first-year students calling each reason very important."
     }
   ],
   "sources": [
